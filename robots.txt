@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://NasanTechnology888.github.io/Nasan-web/sitemap.xml
